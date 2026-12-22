@@ -1,0 +1,15 @@
+main section {
+    max-width: 1000px;
+    align-items: flex-start; /* au niveau de style.css on a  align-items: center; */
+    text-align: left;
+    padding-left: 25px;
+    margin: 0 auto; /* Centre la section horizontalement */
+    }
+main h2{
+    text-decoration: underline;
+}
+
+main p {
+    text-indent: 25px;
+}
+

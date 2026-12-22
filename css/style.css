@@ -1,0 +1,129 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:16px;
+    font-weight:normal;
+    font-style:normal;
+    min-height: 100vh;/*maintenir le footer en bas de l'écran même lorsque le contenu est court.*/
+    display: flex;/*permet d'organiser, d'aligner et d'espacer les éléments enfants d'un conteneur.*/
+    flex-direction: column;/*permet de disposer les éléments enfants verticalement, les uns sous les autres(verticalement)*/
+    color: #061e40;  
+}
+
+/*header*/
+
+header{
+    padding: 10px 40px ;/* 10px en haut et en bas, 40px sur les côtés */
+    display: flex; /* une a cote de lautre en header*/
+    align-items: center;
+    justify-content: space-between;/*répartit les éléments en laissant un espace égal entre eux le long de l'axe principal*/
+}
+
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 4px ;
+    flex-wrap: wrap;
+    }
+
+nav ul li a {
+    text-decoration: none;
+    text-align: center;
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 10px;
+    color: #061e40;
+}
+main section article a:hover,footer a:hover,nav ul li a:hover,.courant{
+    text-decoration:underline;
+    color: #5B3FBF;
+    font-weight: bold;/*permet de mettre le texte en gras*/
+}
+
+.identite{
+    display: flex ;/*le logo et le nom passent côte à côte.*/
+    align-items: center ;/*ils sont centrés verticalement.*/
+    gap: 10px ; /*l'espace entre le logo et le nom*/
+}
+
+
+.separer {
+    border: none;
+    height: 2px;
+    background-color: #061e40;
+}
+
+/*main*/
+
+
+main{
+    padding:40px;
+    flex: 1;/* le main prend toute la place libre */
+}
+.profil{
+    text-align: center;/*centre le texte à l'intérieur de chaque ligne.*/
+}
+main section{
+    display: flex;/*active Flexbox sur la section*/
+    flex-direction: column;/*empile les éléments l'un sous l'autre*/
+    line-height: 2;
+    align-items: center;/*centre chaque élément horizontalement.*/
+}
+#biographie {
+    max-width: 700px;
+    line-height: 2;
+}
+
+#logo{
+    height: 40px;
+    border-radius: 8px;
+}
+#personnel{
+    height: 210px;
+    width: 210px;
+    border: 2px solid #061e40;
+    object-fit: cover;/*évite que ta photo soit déformée dans le cercl*/
+    -moz-border-radius: 50%; 
+    -webkit-border-radius: 50%; 
+    border-radius: 50%;
+    
+}
+
+.reseaux {
+    flex-direction: row;/*Place les éléments horizontalement, sur une même ligne*/
+    justify-content: center;/*Centre les éléments horizontalement dans leur conteneur.*/
+    gap: 10px;/*Ajoute un espace de 10 pixels entre les icônes*/
+    margin-top: auto;   /* pousse les icônes en bas du main */
+    
+}
+
+.icone{
+    height: 44px;
+    width: 44px;
+    -moz-border-radius: 8px; 
+    -webkit-border-radius: 8px; 
+    border-radius: 8px;
+}
+.icone:hover{
+    border-style: outset;
+}
+
+
+/*footer*/
+
+
+footer{
+    padding: 10px;
+    text-align: center;
+}
+footer a{
+    color: #061e40;
+    text-decoration: none;
+}
+
+
+

@@ -1,0 +1,16 @@
+main section article a{
+    color: #5B3FBF;
+    text-decoration:none;
+}
+.continue{
+    text-align: left;
+}
+main section ul li article p {
+    margin-left: 60px;
+}
+.titr{
+    margin-left: 40px;
+}
+p spam{
+    text-decoration:underline;
+}

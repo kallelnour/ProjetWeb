@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="text/javascript" src="../js/script.js"></script>
+    <link href = "../css/style.css" rel = "stylesheet" type = "text/css">
+    <link href = "../css/style_quiz.css" rel = "stylesheet" type = "text/css">
+    <title>Quizz - Nour Kallel</title>
+</head>
+<body>
+    <header>
+        <h2>Quizz Aéromodélisme</h2>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours académique</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="experiences.html">Expériences</a></li>
+                <li><a href="manifestations.html">Manifestations</a></li>
+                <li><a href="matieres.html">Matières et projets</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html"class="courant">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="temoignage.html">Témoignage IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr class="separer">
+    <main>
+        <h2>Testez vos connaissances en aéromodélisme </h2>
+        <br>
+        <p>
+            Ce quizz contient 10 questions sur les planeurs lancés à la main.
+            Choisissez une seule réponse pour chaque question.
+        </p>
+        <br>
+        <form name="formQuiz" onsubmit="verifierQuiz( )">
+            <fieldset><!--regrouper les champs-->
+                <legend>1. Qu'est-ce qu'un planeur ?</legend>
+
+                <input type="radio" name="q1" value="a">
+                <label>Un avion qui utilise un moteur à réaction</label>
+                <br>
+
+                <input type="radio" name="q1" value="b">
+                <label>Un aéronef qui vole sans moteur</label>
+                <br>
+
+                <input type="radio" name="q1" value="c">
+                <label>Un hélicoptère miniature</label>
+                <br>
+            </fieldset>
+
+            <fieldset><!--regrouper les champs-->
+                 <legend>2. Quel est le rôle principal des ailes ?</legend>
+
+                <input type="radio" name="q2" value="a">
+                <label>Produire la portance</label>
+                <br>
+
+                <input type="radio" name="q2" value="b">
+                <label>Produire le bruit</label>
+                <br>
+
+                <input type="radio" name="q2" value="c">
+                <label>Augmenter le poids</label>
+                <br>
+            </fieldset>
+
+            <fieldset><!--regrouper les champs-->
+                 <legend>3. Qu'est-ce que la portance ?</legend>
+
+                <input type="radio" name="q3" value="a">
+                <label>Une force qui s'oppose au poids</label>
+                <br>
+
+                <input type="radio" name="q3" value="b">
+                <label>Une force qui ralentit le planeur au sol</label>
+                <br>
+
+                <input type="radio" name="q3" value="c">
+                <label>Une force qui attire le planeur vers le sol</label>
+                <br>
+            </fieldset>
+
+            <fieldset><!--regrouper les champs-->
+                <legend>4. Quel matériau est souvent utilisé pour fabriquer les planeurs légers ?</legend>
+
+                <input type="radio" name="q4" value="a">
+                <label>Le béton</label>
+                <br>
+
+                <input type="radio" name="q4" value="b">
+                <label>La mousse</label>
+                <br>
+
+                <input type="radio" name="q4" value="c">
+                <label>Le verre épais</label>
+                <br>
+            </fieldset>
+
+            <fieldset><!--regrouper les champs-->
+                <legend>5. Quel est le rôle de la queue du planeur ?</legend>
+
+                <input type="radio" name="q5" value="a">
+                <label>Assurer la stabilité et le contrôle</label>
+                <br>
+
+                <input type="radio" name="q5" value="b">
+                <label>Augmenter la consommation d'énergie</label>
+                <br>
+
+                <input type="radio" name="q5" value="c">
+                <label>Décorer le planeur uniquement</label>
+                <br>
+            </fieldset>
+
+            <fieldset>
+            <legend>6. Quel est le rôle du centre de gravité ?</legend>
+
+            <input type="radio" name="q6" value="a">
+            <label>Le point où le poids du planeur peut être considéré comme concentré</label>
+            <br>
+
+            <input type="radio" name="q6" value="b">
+            <label>Le point le plus haut du planeur</label>
+            <br>
+
+            <input type="radio" name="q6" value="c">
+            <label>La longueur des ailes</label>
+            <br>
+        </fieldset>
+
+        <fieldset>
+            <legend>7. Quel est l'objectif d'un bon lancer à la main ?</legend>
+
+            <input type="radio" name="q7" value="a">
+            <label>Lancer le planeur verticalement vers le haut</label>
+            <br>
+
+            <input type="radio" name="q7" value="b">
+            <label>Donner au planeur une vitesse initiale adaptée</label>
+            <br>
+
+            <input type="radio" name="q7" value="c">
+            <label>Lancer le planeur vers le sol</label>
+            <br>
+        </fieldset>
+
+        <fieldset>
+            <legend>8. Quel phénomène peut aider un planeur à rester en altitude ?</legend>
+
+            <input type="radio" name="q8" value="a">
+            <label>Les courants ascendants</label>
+            <br>
+
+            <input type="radio" name="q8" value="b">
+            <label>La pluie</label>
+            <br>
+
+            <input type="radio" name="q8" value="c">
+            <label>Le frottement au sol</label>
+            <br>
+        </fieldset>
+
+        <fieldset>
+            <legend>9. Que peut provoquer un mauvais équilibrage du planeur ?</legend>
+
+            <input type="radio" name="q9" value="a">
+            <label>Une amélioration automatique du vol</label>
+            <br>
+
+            <input type="radio" name="q9" value="b">
+            <label>Une instabilité pendant le vol</label>
+            <br>
+
+            <input type="radio" name="q9" value="c">
+            <label>Une augmentation de la taille des ailes</label>
+            <br>
+        </fieldset>
+
+        <fieldset>
+            <legend>10. Quel est le rôle des gouvernes ?</legend>
+
+            <input type="radio" name="q10" value="a">
+            <label>Contrôler la direction et l'attitude du planeur</label>
+            <br>
+
+            <input type="radio" name="q10" value="b">
+            <label>Augmenter le poids</label>
+            <br>
+
+            <input type="radio" name="q10" value="c">
+            <label>Remplacer les ailes</label>
+            <br>
+        </fieldset>
+        <br>
+        
+        <input type="button" value="Valider mes réponses" onclick="verifierQuiz(this.form)" class="button">
+
+        </form>
+        <div id="correction" hidden>
+            <h3>Réponses correctes</h3>
+            <ol>
+                <li>Un aéronef qui vole sans moteur</li>
+                <li>Produire la portance</li>
+                <li>Une force qui s'oppose au poids</li>
+                <li>La mousse</li>
+                <li>Assurer la stabilité et le contrôle</li>
+                <li>Le point où le poids du planeur peut être considéré comme concentré</li>
+                <li>Donner au planeur une vitesse initiale adaptée</li>
+                <li>Les courants ascendants</li>
+                <li>Une instabilité pendant le vol</li>
+                <li>Contrôler la direction et l'attitude du planeur</li>
+            </ol>
+        </div>
+        
+    </main>
+    <hr class="separer">
+    <footer>
+            <p>Nour Kallel. Étudiante en génie informatique à l'IIT</p>
+            <a href="contact.html">Me contacter</a>
+    </footer>
+    
+</body>
+</html>

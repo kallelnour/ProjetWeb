@@ -1,0 +1,10 @@
+main{
+    max-width: 1000px;
+    margin: 0 auto; /* Centre la section horizontalement */
+}
+main p{
+    text-indent: 50px;
+}
+article p{
+    text-indent: 75px;
+}

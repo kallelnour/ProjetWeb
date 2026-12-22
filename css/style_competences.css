@@ -1,0 +1,15 @@
+.competences{
+    display: flex;/*les deux blocs se placent côte à côte*/
+    gap: 50px;
+    justify-content: center;/*les deux carreaux se placent au milieu de la page, avec un espace libre de chaque côté.*/
+}
+.colonne{
+    /*les sections d'une même colonne s'empilent verticalement avec un écart*/
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #061e40;
+    border-radius: 8px;
+    padding: 20px 20px;
+    width: fit-content; /* prend juste la largeur de son contenu*/
+    text-align: center;
+}

@@ -1,0 +1,23 @@
+main section {
+    align-items: flex-start; /* au niveau de style.css on a  align-items: center; */
+    text-align: left;
+}
+main h2{
+    text-indent: 25px;
+    text-decoration: underline;
+}
+article{
+    text-indent: 50px;
+}
+main p {
+    text-indent: 75px;
+}
+main ul{
+    text-indent: 0;/*supprime le retrait hérité*/
+    padding-left: 115px;
+}
+span{
+    text-decoration: underline;
+    color: #5B3FBF;
+    font-weight: bold;
+}

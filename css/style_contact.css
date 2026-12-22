@@ -1,0 +1,59 @@
+main section {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 2px solid #061e40;
+    border-radius: 15px;
+}
+
+form {
+    width: 100%;
+}
+
+form label {
+    display: block;/*Place les éléments sur des lignes séparées*/
+    font-weight: bold;    
+}
+
+form input[type="text"],form input[type="email"],form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #061e40;
+    border-radius: 8px;
+    box-sizing: border-box;/*permet d'inclure le padding et la bordure dans la largeur et la hauteur définies de l'élément*/
+    margin-bottom: 10px;
+   
+}
+
+form textarea {
+    height: 80px;
+}
+
+form input[type="button"],form input[type="reset"] {
+    padding: 10px 20px;
+    border: 1px solid #061e40;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+form input[type="button"] ,form input[type="reset"]{
+    background-color: #061e40;
+    color: white;
+}
+.button {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding-bottom: 9px;
+}
+main section a{
+    color: #061e40;
+    text-decoration:none;
+}
+
+main section a:hover{
+    color: #5B3FBF;
+    text-decoration:underline;
+    font-weight:bold;
+}
+

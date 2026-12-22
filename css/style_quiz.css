@@ -1,0 +1,32 @@
+main{
+    margin: 0 auto;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 900px;
+
+}
+
+fieldset {
+    border: 2px solid #061e40;
+    border-radius: 15px;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+    line-height: 2;
+}
+.button{
+    display: flex;
+    width: fit-content; /* Ajuste la largeur au contenu */
+    padding: 12px 25px;
+    align-self: center; /* Centre le bouton */
+    background-color: #061e40;
+    color: white;
+    border-radius: 15px;
+    border-color:#061e40;
+
+}
+form input[type="radio"] {
+    accent-color: #061e40; /*couleur de cercle sélectionné*/
+}

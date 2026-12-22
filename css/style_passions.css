@@ -1,0 +1,27 @@
+
+main {
+    display: flex;/*les blocs se placent côte à côte*/
+    flex-wrap: wrap;/* Permet le retour à la ligne si l'espace est insuffisant */
+    gap: 25px; /* Ajoute un espace de 25px entre les blocs */
+    align-items: stretch;/* Donne la même hauteur aux cadres */
+    align-content: center;   /* Centrage vertical */
+}
+main section {
+    border: 2px solid #061e40;/*solid trait cont*/
+    border-radius: 15px;
+    padding: 25px;
+    flex: 1;
+    min-width: 250px;
+    align-items: flex-start;
+    max-height: 200px;
+}
+
+main h2 {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 15px;
+}
+main ul {
+    padding-left: 20px;
+}
+
